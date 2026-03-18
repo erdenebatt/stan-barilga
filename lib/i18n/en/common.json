@@ -1,0 +1,114 @@
+{
+  "site": {
+    "name": "Barilga.MGL.MN",
+    "title": "Mongolia Construction Industry Platform",
+    "description": "Construction industry news, research, development, and reports in one place"
+  },
+  "nav": {
+    "home": "Home",
+    "news": "News",
+    "research": "Research",
+    "development": "Development",
+    "reports": "Reports",
+    "whoIsWho": "Who's Who",
+    "search": "Search"
+  },
+  "hero": {
+    "title": "Mongolia's Construction Industry",
+    "subtitle": "News, research, development, reports — all in one place",
+    "cta": "Learn More",
+    "latestNews": "Latest News"
+  },
+  "sections": {
+    "news": {
+      "title": "News",
+      "description": "Latest news and updates from the construction industry",
+      "latest": "Latest News",
+      "all": "All News",
+      "readMore": "Read More",
+      "categories": {
+        "all": "All",
+        "construction": "Construction",
+        "infrastructure": "Infrastructure",
+        "policy": "Policy",
+        "market": "Market",
+        "technology": "Technology"
+      }
+    },
+    "research": {
+      "title": "Research",
+      "description": "Research and analysis in the construction sector",
+      "latest": "Latest Research",
+      "categories": {
+        "all": "All",
+        "market": "Market Research",
+        "technology": "Technology Research",
+        "sustainability": "Sustainability",
+        "safety": "Safety",
+        "materials": "Materials Science"
+      }
+    },
+    "development": {
+      "title": "Development",
+      "description": "Construction industry development, innovation, and new technologies",
+      "innovations": "Innovations",
+      "projects": "Projects",
+      "standards": "Standards",
+      "greenBuilding": "Green Building",
+      "bim": "BIM Technology",
+      "smartCity": "Smart City"
+    },
+    "reports": {
+      "title": "Reports",
+      "description": "Construction industry reports and statistics",
+      "annual": "Annual Reports",
+      "quarterly": "Quarterly Reports",
+      "monthly": "Monthly Reports",
+      "statistics": "Statistics",
+      "download": "Download"
+    },
+    "whoIsWho": {
+      "title": "Who's Who",
+      "description": "Leading companies and professionals in the construction industry",
+      "companies": "Companies",
+      "leaders": "Leaders",
+      "architects": "Architects",
+      "engineers": "Engineers",
+      "associations": "Associations",
+      "profile": "Profile",
+      "viewAll": "View All"
+    }
+  },
+  "stats": {
+    "totalProjects": "Total Projects",
+    "activeCompanies": "Active Companies",
+    "totalInvestment": "Total Investment",
+    "employedWorkers": "Employed Workers",
+    "trillion": "trillion ₮",
+    "thousand": "thousand"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "noResults": "No results found",
+    "seeMore": "See More",
+    "back": "Back",
+    "share": "Share",
+    "date": "Date",
+    "category": "Category",
+    "source": "Source",
+    "language": "Language",
+    "mongolian": "Монгол",
+    "english": "English"
+  },
+  "footer": {
+    "about": "About",
+    "aboutText": "Comprehensive information platform for Mongolia's construction industry",
+    "contact": "Contact",
+    "email": "info@barilga.mgl.mn",
+    "links": "Links",
+    "copyright": "© 2026 Barilga.MGL.MN. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}
